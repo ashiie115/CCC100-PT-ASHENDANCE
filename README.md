@@ -3,11 +3,14 @@ Project Title: Attendance Checker
 Group Name: ASHENDANCE
 
 Members: Mendoza, Ashlee Khan P.
+
  Virtudes, Zyril James C.
+
  Garcia, David
+ 
  Alvia, April Mae S.
 
-Date: December 16, 2026
+Date: December 19, 2026
 
 Description: Interactive attendance checker with MSU-IIT red-and-white theme.
 
