@@ -1,27 +1,26 @@
-Project Title: Constellations
+Project Title: Attendance Checker
 
-Group Name: KINITASH
+Group Name: ASHENDANCE
 
-Members: Rodriguez, Kenneth R. & Mendoza, Ashlee Khan P.
+Members: Mendoza, Ashlee Khan P.
+ Virtudes, Zyril James C.
+ Garcia, David
+ Alvia, April Mae S.
 
 Date: December 16, 2026
 
-Description: Interactive learning about the stars.
+Description: Interactive attendance checker with MSU-IIT red-and-white theme.
 
-How to Use: A user picks a constellation or zodiac sign by clicking one of the previews at the bottom,
-follow the previews and after following the preview it reads the origin/fun-fact about that particular constellation
-or zodiac.
+How to Use:Click a student row to cycle Present/Late/Absent. Scroll with mouse wheel, scrollbar, or Up/Down buttons. Press 'R' to reset all to Present
 
 AI-Use Statement: With the assistance of AI tools, we used gemini and claude.
 
-# CONSTELLATION
-An interactive sky map where users follow the guides, connect stars to trace shapes, and learn about them.
+# ATTENDANCE CHECKER
+A attendance checker to monitor a students absence or presence.
 
-# ABOUT THE STARS
+# ABOUT THE PROJECT
+Through this tool, you can easily track and manage attendance for a class of 40+ students in real time!
 
-Through this, you will be able to identify and learn about their nature!
+<img width="899" height="607" alt="222d2498-9ffb-44e8-9b6b-bc3874d4fb0d" src="https://github.com/user-attachments/assets/62b217cf-bc15-4c74-bb84-37e72fac76c8" />
 
-<img width="1287" height="883" alt="image" src="https://github.com/user-attachments/assets/fc1a9d47-ecdc-491f-8ce1-c90cb165b516" />
-
-Our Processing sketch is meant to help beginners explore and recognize zodiac constellations in a simple, interactive way. Instead of leaving users guessing what the star patterns look like,
-they can click a zodiac preview to see how they actually look like and understand their origins while also slowly getting to know each zodiacs by their shapes and forms.
+Our Processing sketch is meant to make taking attendance simple, fast, and organized. Instead of manually marking names on paper, users can click any student row to cycle through **Present**, **Late**, and **Absent** statuses, scroll smoothly through the roster, and quickly reset the list whenever needed.
